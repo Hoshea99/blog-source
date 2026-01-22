@@ -1,7 +1,7 @@
 ---
 title: perf使用初探
 date: 2025-10-24 15:21:15
-categories: cpp
+categories: linux
 ---
 
 # perf简述

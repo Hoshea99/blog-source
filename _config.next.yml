@@ -45,6 +45,13 @@ scheme: Muse
 # Dark Mode
 darkmode: false
 
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+  exclude:
+    - cooking
+
 
 # ---------------------------------------------------------------
 # Site Information Settings

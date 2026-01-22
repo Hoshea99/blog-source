@@ -64,6 +64,8 @@ index_generator:
   path: ''
   per_page: 10
   order_by: -date
+  exclude:
+    - cooking
 
 # Category & Tag
 default_category: uncategorized
@@ -118,3 +120,11 @@ related_posts:
   enable: true
   title: 相关文章推荐
   display_in_home: false
+
+# hide_posts 
+# hide_posts:
+#   enable: true
+#   filter_archive: false
+#   filter_tag: false
+#   filter_category: false
+#   filter_local_search: false
