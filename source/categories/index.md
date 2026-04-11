@@ -12,5 +12,6 @@ layout: page
 - [算法](/categories/alg/) 
 - [项目](/categories/proj/) 
 - [python](/categories/python/) 
+- [量化](/categories/quant/) 
 
 <!-- 您可以手动添加更多分类链接 -->
