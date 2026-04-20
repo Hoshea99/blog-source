@@ -76,4 +76,10 @@ git stash pop # 把暂存的代码取回来
    build/      # 编译目录
    ```
 
+3. git status看下有哪些改了，如果想看看改了什么，用如下指令：
+
+   ```bash
+   git diff apps/common.cmake
+   ```
+
    
